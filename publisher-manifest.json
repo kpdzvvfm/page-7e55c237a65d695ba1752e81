@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4a47093fc905c82ec05da5a8",
+  "owner": "kpdzvvfm",
+  "repo": "page-7e55c237a65d695ba1752e81",
+  "title": "durgan",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7e55c237a65d695ba1752e81",
+      "a": "durgan",
+      "b": "2027官方最新地址导航",
+      "entity": "durgan",
+      "brand": "durgan",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fede6f4cc431ef29a3ba1e13e24d15106f23afe5d60f45e3d849b31b27dc9dae",
+      "content": {
+        "primary_entity": "durgan",
+        "keyword1": "durgan",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按手机、电脑和路由器分别选择客户端，各平台配置方式不同。",
+          "AI_CLIENTS_TITLE": "按设备挑客户端",
+          "AI_CLOSING_TEXT": "先选适配设备与套餐，再按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好方案再上手",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月流量从 100GB 到 1000GB，在线设备数覆盖 3 台至 20 台。旗舰版与团队版支持原生流媒体解锁，团队版可定制路由并配备专属客户经理。选择时先确认常用设备数量与月流量需求，再决定按周期付费方式。",
+          "AI_FEATURES_INTRO": "从设备数量、流量用量和订阅周期三个角度挑选套餐。",
+          "AI_FEATURES_TITLE": "挑套餐看三点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版可达 20 台，先统计日常在线的手机、电脑与平板数量。",
+          "AI_FEATURE_TEXT_2": "月流量从 100GB 到 1000GB 递增，常看高清视频或玩外服游戏，建议选 300GB 以上档位。",
+          "AI_FEATURE_TEXT_3": "三档均提供按年付费方案，年付价格为月付的十倍，长期使用可按年订阅简化续费。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量需求预估",
+          "AI_FEATURE_TITLE_3": "付费周期选择",
+          "AI_GUIDE_INTRO": "三步完成从选服务到配置订阅的流程。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "durgan 提供智能线路加速与多设备订阅方案，按流量与设备数划分三档套餐，适配常用客户端，方便在不同设备上配置使用。",
+          "AI_HERO_SUBTITLE": "durgan 多设备加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版解锁原生流媒体",
+          "AI_HIGHLIGHT_3": "年付价格为月付十倍",
+          "AI_PLANS_INTRO": "基础版适合个人轻量使用，旗舰版平衡流量与设备数，团队版面向多人共享与定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量与每月流量需求，再对照基础版、旗舰版与团队版的功能差异。",
+          "AI_STEP_TEXT_2": "查看所选套餐对设备系统的适配说明，确认手机、电脑或路由器与客户端匹配。",
+          "AI_STEP_TEXT_3": "按对应客户端的配置文档导入订阅信息，完成后即可在选定设备上使用。",
+          "AI_STEP_TITLE_1": "选服务",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "durgan 多设备订阅",
+          "AI_FAQ_TITLE": "常见问答",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "durgan 套餐的流量用完后会怎样？",
+          "AI_FAQ_ANSWER_1": "月付套餐在当月流量耗尽后暂停加速服务，可升级档位或等待下月流量重置。年付用户可在周期内按套餐说明申请重置。",
+          "AI_FAQ_QUESTION_2": "支持同时在线的设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。同一时间超出限制会连接失败。",
+          "AI_FAQ_QUESTION_3": "订阅链接可以导入哪些客户端？",
+          "AI_FAQ_ANSWER_3": "订阅链接可导入 Clash、Shadowrocket、v2rayN 等主流客户端，具体兼容情况请查阅对应客户端的订阅导入说明。",
+          "AI_FAQ_QUESTION_4": "旗舰版与团队版的线路有什么区别？",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线游戏加速优化，团队版在此基础上提供 VIP 专属高带宽节点，并支持企业定制路由。",
+          "AI_FAQ_QUESTION_5": "年付套餐比月付能节省多少？",
+          "AI_FAQ_ANSWER_5": "基础版年付 ¥150 相当于月均约 ¥12.5，旗舰版年付 ¥350 相当于月均约 ¥29.2，团队版年付 ¥850 相当于月均约 ¥70.8。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jiangyanai.cn",
+    "host": "jiangyanai.cn"
+  },
+  "file_hashes": {
+    "index.html": "fed670f583f8a495b8059e09c6e005da68776fb41f3e8f17288334f67d5978fa",
+    "sitemap.xml": "d7bc415963ba6b2dac1d90cca74154dfc5508710b1b83a52c4f1b301ca891280",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5f089c4dbda389cb02cedd79b812d1476a88bb9fe367ca8af7fc6bf426fa0e27",
+    "robots.txt": "3df1bcfdfcf1fc94747523bfa0997b14a624fec5ed3186cf2c12aa9b23bfd3a5",
+    "ab78798778f4fa6d32428e453a9cd306.txt": "0140b618d27cae0aa8c10e5629d3c4c25278796f6d0c95b981cc6a004d09a08d"
+  },
+  "revision": "89d8c9040f26632fcf0a8660b35ce64b5c75c6ad525bea634b405e476ab19e5e"
+}
